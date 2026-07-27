@@ -1,0 +1,2 @@
+# tictactoebotwithminimax
+look at readme
